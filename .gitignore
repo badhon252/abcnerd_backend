@@ -154,4 +154,8 @@ $RECYCLE.BIN/
 abcnerd-backend.zip
 
 # End of https://mrkandreev.name/snippets/gitignore-generator/#Node,Windows,VisualStudioCode
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
